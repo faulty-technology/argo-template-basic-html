@@ -10,7 +10,7 @@
 replicas: 1
 
 container:
-  tag: latest
+  tag: sha-e1c69df31ed0f32e6523e286c5fa13bd152e48f2
 
 resourceQuota:
   enabled: false
