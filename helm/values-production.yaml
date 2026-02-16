@@ -1,0 +1,19 @@
+# =============================================================================
+# __APP_NAME__ - Production Environment Overrides
+# =============================================================================
+# These values override values-defaults.yaml for production deployments.
+# Only specify fields that differ from the defaults.
+#
+# Layering: chart defaults -> values-defaults.yaml -> values-production.yaml
+# =============================================================================
+
+replicas: 1
+
+container:
+  tag: latest
+
+resourceQuota:
+  enabled: false
+
+commonLabels:
+  environment: production
